@@ -1,9 +1,8 @@
 name: update-deals
 
+# CU·세븐일레븐이 GitHub(해외) 서버 접속을 막아서 자동 실행은 끄고, 매일 갱신은 Mac의 update.sh가 해요.
 on:
-  schedule:
-    - cron: '0 21 * * *'   # 매일 06:00 (한국 시간)
-  workflow_dispatch: {}     # Actions 탭에서 수동 실행
+  workflow_dispatch: {}     # Actions 탭에서 수동 실행 (이마트24만 수집돼서 점검에서 멈춰요)
 
 permissions:
   contents: write
